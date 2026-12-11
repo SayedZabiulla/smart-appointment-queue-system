@@ -100,22 +100,24 @@ Major workflows tested include:
 
 ## AI Development Tool Usage – Code0
 
-Document 3–5 actual development activities:
+## Code0 AI-Assisted Development
 
-1. **[Task name]**
-   - How Code0 helped:
-   - What I independently verified:
-   - Final outcome:
+Code0 (VS Code Extension) was used to assist in improving and debugging the Smart Appointment and Queue Management System.
 
-2. **[Task name]**
-   - How Code0 helped:
-   - What I independently verified:
-   - Final outcome:
+### Tasks Assisted by Code0
 
-3. **[Task name]**
-   - How Code0 helped:
-   - What I independently verified:
-   - Final outcome:
+- Identified and helped debug errors in the existing code.
+- Reviewed React components for code quality and readability.
+- Identified duplicate and unnecessary code.
+- Assisted with fixing React `useEffect` and automatic dashboard refresh issues.
+- Reviewed API validation and error-handling logic.
+- Helped identify potential security vulnerabilities.
+- Reviewed MongoDB queries for possible performance improvements.
+- Suggested improvements to frontend and backend code structure.
+- Assisted with debugging API integration between React and Express.js.
+- Recommended ways to improve application performance while preserving existing functionality.
+
+**Note:** Code0 was used as a development assistant. Suggested changes were reviewed and tested during development.
 
 
 ## Future Improvements
